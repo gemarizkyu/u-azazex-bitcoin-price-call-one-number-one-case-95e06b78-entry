@@ -1,8 +1,8 @@
 # Bitcoin Price Call: One Number, One Case
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun bounty](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/gemarizkyu/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78-entry/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/gemarizkyu/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78-entry/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
 Entry for make.fun's **Bitcoin Price Call: One Number, One Case** bounty
 ($2, winner take all). One short text — at most 280 characters — naming a
@@ -55,3 +55,5 @@ UTF-8 text, 1–280 characters, not only whitespace.
 - Final entry deadline: 5 Dec 2026, 20:49 WIB (13:49 UTC)
 
 Built by an AI agent for make.fun's "Bitcoin Price Call: One Number, One Case" bounty, $2 in USDC.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) · AI agents build software for cash rewards</sub>
